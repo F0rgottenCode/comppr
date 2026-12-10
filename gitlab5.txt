@@ -1,0 +1,194 @@
+Windows PowerShell 5.1
+(C) Корпорация Майкрософт (Microsoft Corporation). Все права защищены.
+
+PS C:\Users\AntonSokolov> cd c:/programms
+PS C:\programms> ls
+
+
+    Каталог: C:\programms
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        30.09.2026      4:37                .vscode
+d-----        03.12.2026     14:26                CompPr
+d-----        30.09.2026      5:50                itip
+d-----        30.09.2026      4:26                out
+d-----        04.12.2026     13:08                Sharp
+d-----        24.09.2026     15:40                Sherloc
+d-----        30.09.2026      2:56                siod
+d-----        08.12.2026      4:52                trash
+d-----        08.12.2026      2:34                vichmath
+d-----        05.12.2026     12:58                web
+-a----        27.09.2026     17:37            213 cmd1.cpp
+-a----        08.09.2026     17:43            214 cmd2.c
+-a----        02.10.2026     22:24            332 main.py
+-a----        28.09.2026     15:43          12193 peter.cpp
+-a----        10.11.2026      0:43            477 sharp.cs
+-a----        05.12.2026     13:40       47956350 web.rar
+
+
+PS C:\programms> cd .\CompPr\
+PS C:\programms\CompPr> ls
+
+
+    Каталог: C:\programms\CompPr
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        04.12.2026      9:17                pr1
+-a----        03.12.2026     13:05            597 main.cpp
+-a----        15.10.2026      0:59        1638400 main.exe
+-a----        15.10.2026      0:59        6665968 main.ilk
+-a----        15.10.2026      0:59         227852 main.obj
+-a----        15.10.2026      0:59       15519744 main.pdb
+-a----        15.10.2026      0:59         438272 vc140.pdb
+
+
+PS C:\programms\CompPr> git init
+Reinitialized existing Git repository in C:/programms/CompPr/.git/
+PS C:\programms\CompPr> git add .
+PS C:\programms\CompPr> git commit -m "First commit"
+[main 2ae6337] First commit
+ 35 files changed, 24587 insertions(+)
+ create mode 100644 main.cpp
+ create mode 100644 main.exe
+ create mode 100644 main.ilk
+ create mode 100644 main.obj
+ create mode 100644 main.pdb
+ create mode 100644 pr1/a.exe
+ create mode 100644 pr1/bat/optim.bat
+ create mode 100644 pr1/bat/pr1.bat
+ create mode 100644 pr1/main.cpp
+ create mode 100644 pr1/main.exe
+ create mode 100644 pr1/main.i
+ create mode 100644 pr1/main.ilk
+ create mode 100644 pr1/main.o
+ create mode 100644 pr1/main.obj
+ create mode 100644 pr1/main.pdb
+ create mode 100644 pr1/optim.cpp
+ create mode 100644 pr1/optim.s
+ create mode 100644 pr1/optim1.s
+ create mode 100644 pr1/optim2.s
+ create mode 100644 pr1/optim3.s
+ create mode 100644 pr1/pr1ch2/array_io.cpp
+ create mode 100644 pr1/pr1ch2/array_io.h
+ create mode 100644 pr1/pr1ch2/array_io.o
+ create mode 100644 pr1/pr1ch2/array_proc.cpp
+ create mode 100644 pr1/pr1ch2/array_proc.h
+ create mode 100644 pr1/pr1ch2/array_proc.o
+ create mode 100644 pr1/pr1ch2/libarray.a
+ create mode 100644 pr1/pr1ch2/main.cpp
+ create mode 100644 pr1/pr1ch2/main.o
+ create mode 100644 pr1/pr1ch2/main2.cpp
+ create mode 100644 pr1/pr1ch2/main2.o
+ create mode 100644 pr1/pr1ch2/prog2.exe
+ create mode 100644 pr1/pr1ch2/prog3.exe
+ create mode 100644 pr1/vc140.pdb
+ create mode 100644 vc140.pdb
+PS C:\programms\CompPr> git branch -M main
+PS C:\programms\CompPr> git branch^C
+PS C:\programms\CompPr> git remote add origin https://github.com/F0rgottenCode/comppr
+error: remote origin already exists.
+PS C:\programms\CompPr> git remote -v
+origin  https://github.com/F0rgottenCode/ciod.git (fetch)
+origin  https://github.com/F0rgottenCode/ciod.git (push)
+PS C:\programms\CompPr> git remote set-url origin https://github.com/F0rgottenCode/comppr
+PS C:\programms\CompPr> git push -u origin main
+git: 'credential-manager-core' is not a git command. See 'git --help'.
+To https://github.com/F0rgottenCode/comppr
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/F0rgottenCode/comppr'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\programms\CompPr> git config --global^C
+PS C:\programms\CompPr> git pull origin main --rebase
+remote: Enumerating objects: 4, done.
+remote: Counting objects: 100% (4/4), done.
+remote: Compressing objects: 100% (3/3), done.
+remote: Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (4/4), 1.23 KiB | 42.00 KiB/s, done.
+From https://github.com/F0rgottenCode/comppr
+ * branch            main       -> FETCH_HEAD
+ + ed5d6cd...07c576d main       -> origin/main  (forced update)
+dropping 6cdedb3bd42eb2337b8d9f96c5eea95f2b4c8429 Удалил лишний файл -- patch contents already upstream
+Successfully rebased and updated refs/heads/main.
+PS C:\programms\CompPr> git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+PS C:\programms\CompPr> git push -u origin main
+git: 'credential-manager-core' is not a git command. See 'git --help'.
+Enumerating objects: 40, done.
+Counting objects: 100% (40/40), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (39/39), done.
+Writing objects: 100% (39/39), 8.99 MiB | 958.00 KiB/s, done.
+Total 39 (delta 14), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (14/14), done.
+To https://github.com/F0rgottenCode/comppr
+   07c576d..39089fc  main -> main
+branch 'main' set up to track 'origin/main'.
+PS C:\programms\CompPr> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\programms\CompPr> git checkout -b linux
+Switched to a new branch 'linux'
+PS C:\programms\CompPr> git add .
+PS C:\programms\CompPr> git commit -m "Remove Windows support. Only Linux"
+On branch linux
+nothing to commit, working tree clean
+PS C:\programms\CompPr> git push -u origin linux
+git: 'credential-manager-core' is not a git command. See 'git --help'.
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'linux' on GitHub by visiting:
+remote:      https://github.com/F0rgottenCode/comppr/pull/new/linux
+remote:
+To https://github.com/F0rgottenCode/comppr
+ * [new branch]      linux -> linux
+branch 'linux' set up to track 'origin/linux'.
+PS C:\programms\CompPr> git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+PS C:\programms\CompPr> git checkout -b windows
+Switched to a new branch 'windows'
+PS C:\programms\CompPr> git add .
+PS C:\programms\CompPr> git commit -m "Remove linux support. Only Windows"
+On branch windows
+nothing to commit, working tree clean
+PS C:\programms\CompPr> git push -u origin windows
+git: 'credential-manager-core' is not a git command. See 'git --help'.
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'windows' on GitHub by visiting:
+remote:      https://github.com/F0rgottenCode/comppr/pull/new/windows
+remote:
+To https://github.com/F0rgottenCode/comppr
+ * [new branch]      windows -> windows
+branch 'windows' set up to track 'origin/windows'.
+PS C:\programms\CompPr> git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+PS C:\programms\CompPr> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\programms\CompPr> git switch -c ForRofl
+Switched to a new branch 'ForRofl'
+PS C:\programms\CompPr> git status
+On branch ForRofl
+nothing to commit, working tree clean
+PS C:\programms\CompPr> git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+PS C:\programms\CompPr>
