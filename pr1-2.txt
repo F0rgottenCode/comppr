@@ -1,0 +1,87 @@
+
+c:\programms\CompPr\pr1\pr1ch2>dir
+ Том в устройстве C не имеет метки.
+ Серийный номер тома: 7E11-EF3D
+
+ Содержимое папки c:\programms\CompPr\pr1\pr1ch2
+
+10.12.2026  15:21    <DIR>          .
+10.12.2026  15:21    <DIR>          ..
+10.12.2026  15:21               384 array_io.cpp
+10.12.2026  15:21               159 array_io.h
+10.12.2026  15:21            11 184 array_io.o
+10.12.2026  15:21               962 array_proc.cpp
+10.12.2026  15:21               421 array_proc.h
+10.12.2026  15:21             6 259 array_proc.o
+10.12.2026  15:21            19 204 libarray.a
+10.12.2026  15:21               562 main.cpp
+10.12.2026  15:21            20 596 main.o
+10.12.2026  15:21               415 main2.cpp
+10.12.2026  15:21            19 961 main2.o
+10.12.2026  15:21            67 587 prog2.exe
+10.12.2026  15:21            67 012 prog3.exe
+              13 файлов        214 706 байт
+               2 папок  99 243 229 184 байт свободно
+
+c:\programms\CompPr\pr1\pr1ch2>g++ -Wall -wextra -std=c++17 -c array_io.cpp -o array_io.o
+g++: error: unrecognized command line option '-wextra'; did you mean '-Wextra'?
+
+c:\programms\CompPr\pr1\pr1ch2>g++ -Wall -Wextra\ -std=c++17 -c array_io.cpp -o array_io.o
+g++: error: unrecognized command line option '-Wextra\'; did you mean '-Wextra'?
+
+c:\programms\CompPr\pr1\pr1ch2>g++ -Wall -Wextra -std=c++17 -c array_io.cpp -o array_io.o
+
+c:\programms\CompPr\pr1\pr1ch2>g++ -Wall -Wextra -std=c++17 -c array_ops.cpp -o array_ops.o
+g++: error: array_ops.cpp: No such file or directory
+g++: fatal error: no input files
+compilation terminated.
+
+c:\programms\CompPr\pr1\pr1ch2>g++ -Wall -Wextra -std=c++17 -c array_proc.cpp -o array_proc.o
+
+c:\programms\CompPr\pr1\pr1ch2>g++ -Wall -Wextra -std=c++17 -c array_proc.cpp -o array_proc.o
+
+c:\programms\CompPr\pr1\pr1ch2>g++ prog2.o array_io.o array_proc.o -o prog2
+g++: error: prog2.o: No such file or directory
+
+c:\programms\CompPr\pr1\pr1ch2>dir
+ Том в устройстве C не имеет метки.
+ Серийный номер тома: 7E11-EF3D
+
+ Содержимое папки c:\programms\CompPr\pr1\pr1ch2
+
+10.12.2026  15:55    <DIR>          .
+10.12.2026  15:21    <DIR>          ..
+10.12.2026  15:21               384 array_io.cpp
+10.12.2026  15:21               159 array_io.h
+10.12.2026  15:54            11 184 array_io.o
+10.12.2026  15:21               962 array_proc.cpp
+10.12.2026  15:21               421 array_proc.h
+10.12.2026  15:55             6 259 array_proc.o
+10.12.2026  15:21            19 204 libarray.a
+10.12.2026  15:21               562 main.cpp
+10.12.2026  15:21            20 596 main.o
+10.12.2026  15:21               415 main2.cpp
+10.12.2026  15:21            19 961 main2.o
+10.12.2026  15:21            67 587 prog2.exe
+10.12.2026  15:21            67 012 prog3.exe
+              13 файлов        214 706 байт
+               2 папок  99 243 319 296 байт свободно
+
+c:\programms\CompPr\pr1\pr1ch2>g++ -Wall -Wextra -std=c++17 -c prog2.cpp -o prog2.o
+g++: error: prog2.cpp: No such file or directory
+g++: fatal error: no input files
+compilation terminated.
+
+c:\programms\CompPr\pr1\pr1ch2>g++ -Wall -Wextra -std=c++17 -c main.cpp -o prog2.o
+
+c:\programms\CompPr\pr1\pr1ch2>g++ -Wall -Wextra -std=c++17 -c main2.cpp -o prog3.o
+
+c:\programms\CompPr\pr1\pr1ch2>g++ prog2.o array_io.o array_proc.o -o prog2
+
+c:\programms\CompPr\pr1\pr1ch2>g++ prog2.o array_io.o array_proc.o -o prog3
+
+c:\programms\CompPr\pr1\pr1ch2>ar rcs libarray.a array_io.o array_proc.o
+
+c:\programms\CompPr\pr1\pr1ch2>g++ prog2.o -L. -larray -o prog2_lib
+
+c:\programms\CompPr\pr1\pr1ch2>g++ prog3.o -L. -larray -o prog_lib
